@@ -67,6 +67,3 @@ You can adjust game settings in `config.py`:
 ## 🤝 Contributing
 
 Feel free to fork and submit PRs!
-
----
-Made with ❤️ by Antigravity
